@@ -454,7 +454,7 @@
 
 - `In serverless it is important to understand the service limits of all the services used end to end to understand the level of requests that can be handled.`
 
-#### Q63. Can we use pakages with AWS Lambda?
+#### Q63. Can we use packages with AWS Lambda?
 
 - [ ] No, AWS Lambda does not support the use of external packages.
 - [x] Yes, AWS Lambda supports the use of custom and NPM packages
@@ -569,8 +569,8 @@
 
 #### Q73. You are using lambda (with large ram allocations) to process videos uploaded to S3 and to convert from their video format to H264. However the operation fails when dealing with particularly large video files. What is the cause of this?
 
-- [x] The default 5 mintutes timeout.
-- [ ] Lambda does not allow vedio encoding.
+- [x] The default 5 minutes timeout.
+- [ ] Lambda does not allow video encoding.
 - [ ] s3 transfer bottlenecks
 - [ ] s3 cannot talk to Lambda
 

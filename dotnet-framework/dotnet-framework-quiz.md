@@ -321,7 +321,7 @@
 - [ ] `var primes = Tuple.Make(2, 3, 5, 7, 11, 13, 17, 20);`
 - [ ] `var primes = Tuple.Make(2, 3, 5, 7, 11, 13, 17, 19);`
 
-#### Q44. How can you recieve form data without a model binder in a controller action?
+#### Q44. How can you receive form data without a model binder in a controller action?
 
 > Note: The differences are `IFormResult`/`IActionResult` and `Forms`/`Form`
 
@@ -377,7 +377,7 @@ public IActionResult ReceivedDataByRequest()
 - [ ] design patterns make the code more efficient with memory usage
 - [ ] design patterns minimize the number of code lines when creating complex applications
 - [ ] design patterns tend to be more secure and prevent code from being hacked
-- [x] design patterns help you solve issues related to sofware development using a proven solution, and make communication between developers more efficient
+- [x] design patterns help you solve issues related to software development using a proven solution, and make communication between developers more efficient
 
 #### Q47. What is a task?
 
@@ -430,7 +430,7 @@ public IActionResult ReceivedDataByRequest()
 - [ ] host an ASP.NET Code app inside of the IIS worker process, called the out-of-process hosting model, or forward web requests to a backend ASP.NET Core app running the Kesrel server, called the in-process hosting model
 - [ ] create IIS code the server needs in a file with the extension required, or run the IIS server in a mode compatible for ASP.NET Core
 - [ ] package up your C# application and C# packages into .NET modules, or specify which of its packages should be visible to other .NET modules
-- [x] host an ASP.NET Code app inside of the IIS workes process, called the in-process hosting model, or forward web requests to a backend ASP.NET Core app running the Kestrel server, called the out-of-process hosting model
+- [x] host an ASP.NET Code app inside of the IIS works process, called the in-process hosting model, or forward web requests to a backend ASP.NET Core app running the Kestrel server, called the out-of-process hosting model
 
 [ASP.NET Core Module](https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/aspnet-core-module?view=aspnetcore-5.0)
 
