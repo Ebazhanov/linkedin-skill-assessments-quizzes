@@ -191,7 +191,7 @@
 - [ ] Intrusion Detection and Prevention System (IDPS)
 - [ ] Cloud Access Security Broker (CASB)
 
-#### Q26. How many keys would be necessary to accomodate 100 users in an asymmetric cryptography system?
+#### Q26. How many keys would be necessary to accommodate 100 users in an asymmetric cryptography system?
 
 - [x] 200
 - [ ] 400
@@ -773,7 +773,7 @@ What are the primary goals of the digital signature in this scenario? (Choose th
 - [ ] threat
 - [x] event
 
-#### Q100. You are responsible for forensic investigations in your organization.You have been tasked with investigating a compromised virtual application server. Becase a revenue generating application runs on the server, the server needs to be returned to service as quickly as possible.
+#### Q100. You are responsible for forensic investigations in your organization.You have been tasked with investigating a compromised virtual application server. Because a revenue generating application runs on the server, the server needs to be returned to service as quickly as possible.
 
 What is the next step you should take to best fulfill your responsibilities and meet the needs of the business?
 
@@ -906,9 +906,9 @@ What is the next step you should take to best fulfill your responsibilities and 
 - [x] When a User changes roles
 - [ ] On a daily basis
 
-**Explanation**: Privilaged access reviews are one of the most critical components of an organisations security program as they ensure only autherised users have access to the most sensitive systems. They should occur on a fixed periodic basis as well as when ever a privileged user leaves the organisation or changes roles within the organisation
+**Explanation**: Privileged access reviews are one of the most critical components of an organisations security program as they ensure only autherised users have access to the most sensitive systems. They should occur on a fixed periodic basis as well as when ever a privileged user leaves the organisation or changes roles within the organisation
 
-#### Q116. What Term is used to descrbe the defualt set of privileges assigned to a user when a new account is created?
+#### Q116. What Term is used to descrbe the default set of privileges assigned to a user when a new account is created?
 
 - [ ] Aggregation
 - [ ] Transitivity

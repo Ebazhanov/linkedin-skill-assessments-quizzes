@@ -298,7 +298,7 @@ export class TitleCardComponent {
 - [ ] The ? is shorthand for the async pipe. The job value must be an Observable.
 - [x] It is using the safe navigation operator (?) on the job field. If the job field is undefined, the access to the bossName will be ignored and no error will occur.
 - [ ] There is an error in the template syntax. The ? is not valid here.
-- [ ] It is diplaying the job value if it has one; otherwise it is displaying the bossName.
+- [ ] It is displaying the job value if it has one; otherwise it is displaying the bossName.
 
 [StackOverflow](https://stackoverflow.com/a/60182134)
 
