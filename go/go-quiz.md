@@ -1259,10 +1259,12 @@ x, err := myFunc()
 
 #### Q67. When does a variable of type interface{} evaluate to nil?
 
-- [x] It has been assingned a dynamic type whose value is nil. (true)
-- [ ] It has been explicitly set to nil.
-- [ ] It has not been assigned a dynamic type.
-- [ ] It can not evaluate to nil.
+- [x] It has no dynamic type and no value, for example `var i interface{}` or `i = nil`.
+- [ ] It contains a typed nil pointer.
+- [ ] It contains the zero value of a concrete type, such as `0` or `""`.
+- [ ] It can never evaluate to nil.
+
+An interface value is nil only when both its dynamic type and value are nil. A typed nil pointer stored in an interface produces a non-nil interface. See the [Go specification on interface types](https://go.dev/ref/spec#Interface_types).
 
 #### Q68. What value does a string variable hold if it has been allocated but not assigned?
 
