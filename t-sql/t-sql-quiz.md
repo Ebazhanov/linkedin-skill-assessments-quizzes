@@ -151,8 +151,8 @@ SELECT FLOOR(-1234.321)
 
 - [ ] `UPDATE Students SET last_name = 'Smith' WHERE email = 'dfiggins@rouxacademy.com';`
 - [ ] `UPDATE Students SET last_name = 'Figgins' WHERE email = 'dfiggins@rouxacademy.com';`
-- [ ] `UPDATE Students SET last_name = 'Figgins' WHERE last_name = 'Smith' AND first-name = 'Donette';`
-- [x] `UPDATE Students SET last_name = 'Smith' WHERE last_name = 'Figgins' AND first-name = 'Donette';`
+- [ ] `UPDATE Students SET last_name = 'Figgins' WHERE last_name = 'Smith' AND first_name = 'Donette';`
+- [x] `UPDATE Students SET last_name = 'Smith' WHERE last_name = 'Figgins' AND first_name = 'Donette';`
 
 #### Q13. Which of these data types is an approximate numeric?
 
@@ -443,10 +443,10 @@ END;
 
 ![T-SQL-Q36](images/Q36.jpg)
 
-- [x] `UPDATES Students SET team = 'Philosophy Parrots' WHERE team = 'Philosophy Pandas';`
-- [ ] `UPDATES Students SET team = `Philosophy Parrots`WHERE team =`Philosophy Pandas;`
-- [ ] `UPDATES Students SET team = "Philosophy Parrots" WHERE team = "Philosophy Pandas";`
-- [ ] `UPDATES Students SET team = Philosophy Parrots WHERE team = Philosophy Pandas;`
+- [x] `UPDATE Students SET team = 'Philosophy Parrots' WHERE team = 'Philosophy Pandas';`
+- [ ] `UPDATE Students SET team = `Philosophy Parrots`WHERE team =`Philosophy Pandas;`
+- [ ] `UPDATE Students SET team = "Philosophy Parrots" WHERE team = "Philosophy Pandas";`
+- [ ] `UPDATE Students SET team = Philosophy Parrots WHERE team = Philosophy Pandas;`
 
 #### Q37. What is the result of this query?
 
@@ -516,7 +516,7 @@ CREATE TABLE Publishers (
 
 ```tsql
 ALTER TABLE Books
-ADD CONSTRAINT FK Books_PublisherID
+ADD CONSTRAINT FK_Books_PublisherID
 FOREIGN KEY (PublisherID)
 REFERENCES Publishers (PublisherID) ON UPDATE SET NULL
 ```
@@ -525,7 +525,7 @@ REFERENCES Publishers (PublisherID) ON UPDATE SET NULL
 
 ```tsql
 ALTER TABLE Books
-ADD CONSTRAINT FK Books_PublisherID
+ADD CONSTRAINT FK_Books_PublisherID
 FOREIGN KEY (PublisherID)
 REFERENCES Publishers (PublisherID) ON DELETE CASCADE
 ```
