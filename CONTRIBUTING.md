@@ -10,7 +10,7 @@
 
 **🤝 Attaining Contributor Status: An Elevation of Distinction**
 
-> Upon the integration of your Pull Request into our project, you shall be formally designated as a contributor. Your esteemed status shall be prominently acknowledged in our 'README.md,' a testament to your invaluable contributions.
+> Upon the integration of your Pull Request into our project, you shall be formally designated as a contributor. Your esteemed status shall be prominently acknowledged in our 'CONTRIBUTORS.md,' a testament to your invaluable contributions.
 
 **📚 Augmenting Responses with Elucidation and References**
 
