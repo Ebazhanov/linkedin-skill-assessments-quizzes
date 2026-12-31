@@ -84,6 +84,10 @@
 - [ ] the average bid targeting the list
 - [ ] the average monthly spend targeting the list
 
+**Note:** Google Ads stopped generating similar audiences on May 1, 2023, so this question describes a feature that no longer exists.
+
+[Reference](https://web.archive.org/web/20230112141539/https://support.google.com/google-ads/answer/12463119?hl=en)
+
 #### Q13. An auction has a normal bid of $.50 but there is an active bid adjustment of -20%. What is the final bid amount?
 
 - [x] $0.40
@@ -174,6 +178,10 @@
 - [ ] a tracking pixel
 - [ ] all of these answers
 - [x] a seed list of users
+
+**Note:** Google Ads stopped generating similar audiences on May 1, 2023, so this question describes a feature that no longer exists.
+
+[Reference](https://web.archive.org/web/20230112141539/https://support.google.com/google-ads/answer/12463119?hl=en)
 
 #### Q26. How do responsive search ads increase your likelihood of reaching more customers?
 
